@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "channel": "beta",
-  "tag": "v0.4.1-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.4.1-beta.1/SIMxStudio-0.4.1-setup.exe",
-  "notes": "Novo: Exemplos → Verificação analítica (8 problemas com solução fechada e placar Rodar todos)."
+  "tag": "v0.4.2-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.4.2-beta.1/SIMxStudio-0.4.2-setup.exe",
+  "notes": "Novo: Ferramentas → Conectores (OPM Flow instalado e testado com um clique) e Exemplos → Problemas do Dean (2006)."
 }
