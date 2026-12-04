@@ -1,7 +1,7 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "channel": "beta",
-  "tag": "v0.4.2-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.4.2-beta.1/SIMxStudio-0.4.2-setup.exe",
-  "notes": "Novo: Ferramentas → Conectores (OPM Flow instalado e testado com um clique) e Exemplos → Problemas do Dean (2006)."
+  "tag": "v0.4.3-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.4.3-beta.1/SIMxStudio-0.4.3-setup.exe",
+  "notes": "Correção: painel Histórico mostra em mm as séries com unidade no nome (subsidência do Dean em pés)."
 }
