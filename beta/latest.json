@@ -1,7 +1,7 @@
 {
-  "version": "0.4.3",
+  "version": "0.5.0",
   "channel": "beta",
-  "tag": "v0.4.3-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.4.3-beta.1/SIMxStudio-0.4.3-setup.exe",
-  "notes": "Correção: painel Histórico mostra em mm as séries com unidade no nome (subsidência do Dean em pés)."
+  "tag": "v0.5.0-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.5.0-beta.1/SIMxStudio-0.5.0-setup.exe",
+  "notes": "Biblioteca de materiais, seleção por clique e grupos, sessão salva como .dat, resultados no tempo (instantes, seções, ponto x tempo), ponte com Gmsh e ParaView e Assistente de IA opcional (Ferramentas > Assistente de IA)."
 }
