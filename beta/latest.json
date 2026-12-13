@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
+  "version": "0.6.0",
   "channel": "beta",
-  "tag": "v0.5.2-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.5.2-beta.1/SIMxStudio-0.5.2-setup.exe",
-  "notes": "Correção: o Assistente com o Claude Code passa a rodar os comandos já no primeiro pedido."
+  "tag": "v0.6.0-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.0-beta.1/SIMxStudio-0.6.0-setup.exe",
+  "notes": "Fluência de sal: Munson-Dawson e Lubby2, discretização mista nodal e correções de precisão verificadas contra o FLAC3D. Resultados de fluência mudam em relação à 0.5.x."
 }
