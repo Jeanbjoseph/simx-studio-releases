@@ -1,7 +1,7 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "channel": "beta",
-  "tag": "v0.6.1-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.1-beta.1/SIMxStudio-0.6.1-setup.exe",
-  "notes": "Perfis em seção vertical no formato de perfil geomecânico: profundidade no eixo Y com zero no topo e valores no eixo de cima, com o 0 à esquerda."
+  "tag": "v0.6.2-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.2-beta.1/SIMxStudio-0.6.2-setup.exe",
+  "notes": "Mecanismo de ruptura visível no Studio: zerar deslocamentos entre etapas, deformação cisalhante e volumétrica, e no menu Vista as opções Cores contínuas e Mostrar malha."
 }
