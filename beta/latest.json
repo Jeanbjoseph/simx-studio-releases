@@ -1,7 +1,7 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "channel": "beta",
-  "tag": "v0.6.2-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.2-beta.1/SIMxStudio-0.6.2-setup.exe",
-  "notes": "Mecanismo de ruptura visível no Studio: zerar deslocamentos entre etapas, deformação cisalhante e volumétrica, e no menu Vista as opções Cores contínuas e Mostrar malha."
+  "tag": "v0.6.3-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.3-beta.1/SIMxStudio-0.6.3-setup.exe",
+  "notes": "Fator de segurança por redução de resistência (Executar ▸ Fator de segurança) e correção da dilatância com Poisson perto de 0,5."
 }
