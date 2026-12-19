@@ -1,7 +1,7 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "channel": "beta",
-  "tag": "v0.6.3-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.3-beta.1/SIMxStudio-0.6.3-setup.exe",
-  "notes": "Fator de segurança por redução de resistência (Executar ▸ Fator de segurança) e correção da dilatância com Poisson perto de 0,5."
+  "tag": "v0.6.4-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.4-beta.1/SIMxStudio-0.6.4-setup.exe",
+  "notes": "O .dat passa a ler também a sintaxe nativa do FLAC3D 7: o mesmo arquivo roda nos dois programas."
 }
