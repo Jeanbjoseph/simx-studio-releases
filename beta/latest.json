@@ -1,7 +1,7 @@
 {
-  "version": "0.6.6",
+  "version": "0.6.7",
   "channel": "beta",
-  "tag": "v0.6.6-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.6-beta.1/SIMxStudio-0.6.6-setup.exe",
-  "notes": "Convergência em escala log no painel Histórico e K0x/K0y por zona."
+  "tag": "v0.6.7-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.7-beta.1/SIMxStudio-0.6.7-setup.exe",
+  "notes": "K0x/K0y só onde a tensão vertical é apreciável; zonas sem valor em cinza."
 }
