@@ -1,7 +1,7 @@
 {
-  "version": "0.6.4",
+  "version": "0.6.5",
   "channel": "beta",
-  "tag": "v0.6.4-beta.1",
-  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.4-beta.1/SIMxStudio-0.6.4-setup.exe",
-  "notes": "O .dat passa a ler também a sintaxe nativa do FLAC3D 7: o mesmo arquivo roda nos dois programas."
+  "tag": "v0.6.5-beta.1",
+  "url": "https://github.com/Jeanbjoseph/simx-studio-releases/releases/download/v0.6.5-beta.1/SIMxStudio-0.6.5-setup.exe",
+  "notes": "Editor do .dat dentro do Studio e pergunta ao fechar com mudanças não salvas."
 }
